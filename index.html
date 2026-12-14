@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        table {
+            border-collapse: separate;
+            border-spacing: 2px;
+            margin: auto;
+        }
+
+        th {
+            background-color: #17365d;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 8px;
+        }
+
+        tfoot td {
+            font-weight: bold;
+            background-color: #e5edf5;
+        }
+
+        .summary {
+            margin-top: 20px;
+            font-style: italic;
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Details</h2>
+
+    <table
+        width="80%"
+        height="300"
+        cellpadding="8"
+        cellspacing="2"
+        border="1"
+        summary="This table contains student details including roll number, name, course, university and CGPA.">
+
+        <thead>
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>University</th>
+                <th>CGPA</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Aarav Sharma</td>
+                <td>CSE AIFT</td>
+                <td>Chitkara University</td>
+                <td>8.9</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Diya Verma</td>
+                <td>CSE AIFT</td>
+                <td>Chitkara University</td>
+                <td>9.1</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Kabir Singh</td>
+                <td>CSE AIFT</td>
+                <td>Chitkara University</td>
+                <td>8.7</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Total Students: 3</td>
+                <td colspan="2">Average CGPA: 8.90</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <p class="summary">
+        <strong>Summary:</strong>
+        This table contains student details including roll number,
+        name, course, university and CGPA.
+    </p>
+
+</body>
+</html>
